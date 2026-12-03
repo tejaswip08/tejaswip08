@@ -4,7 +4,7 @@
 
 **Frontend Developer @ Mobil80 · Bangalore · Building web, mobile & AI products**
 
-🏆 5 hackathons · 4 achievements on Devpost
+🏆 [5 hackathons · 4 achievements on Devpost](https://devpost.com/tejaswip0811)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white)](https://tejaswiportfolioweb.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tejaswi-sagar)
@@ -29,6 +29,8 @@ I'm a frontend developer who loves turning complex UI problems into smooth exper
 
 ## 🚀 Hackathon Projects
 
+<a href="https://devpost.com/tejaswip0811"><img src="https://img.shields.io/badge/Devpost-tejaswip0811-003E54?style=flat-square&logo=devpost&logoColor=white" alt="Devpost" /></a> &nbsp; **5 hackathons · 4 achievements · 4 projects** — see everything on my [Devpost portfolio](https://devpost.com/tejaswip0811).
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -39,7 +41,7 @@ A Chrome/Firefox new-tab extension where every open tab is a vampire in a **3D g
 
 `WXT (MV3)` `React 19` `TypeScript` `Three.js` `Vitest + fast-check` `Built with Kiro`
 
-[▶ Live demo](https://tejaswip08.github.io/kiroween-tabpire/) · [⬇ Download](https://github.com/tejaswip08/kiroween-tabpire/releases/latest)
+[▶ Live demo](https://tejaswip08.github.io/kiroween-tabpire/) · [⬇ Download](https://github.com/tejaswip08/kiroween-tabpire/releases/latest) · [Devpost](https://devpost.com/software/tabpire)
 
 </td>
 <td width="50%" valign="top">
@@ -61,17 +63,17 @@ I built the whole mobile app — glass UI, custom floating tab bar, flying bee m
 <tr>
 <td width="50%" valign="top">
 
-### 👻 [Haunt for Alexa+](https://github.com/tejaswip08/haunt-alexa)
+### 👻 [Haunt for Alexa+](https://github.com/tejaswip08/haunt-alexa) — *Build, Ship, Shape: Amazon Developer Hackathon*
 Interactive horror stories you **talk your way through** on Alexa+. Say one sentence and an AI narrator writes, voices and branches the story around every answer — served over **MCP**.
 
 `TypeScript` `MCP` `Alexa+`
 
-[▶ Live](https://haunt-firetv.vercel.app)
+[▶ Live](https://haunt-firetv.vercel.app) · [Devpost](https://devpost.com/software/haunt-storytelling)
 
 </td>
 <td width="50%" valign="top">
 
-### 🕵️ [Hush](https://github.com/tejaswip08/hush-heist-reddit)
+### 🕵️ [Hush](https://github.com/tejaswip08/hush-heist-reddit) — *Reddit’s Game of the Day Hackathon*
 A daily **3D stealth heist** played right in the Reddit feed — a new hand-made puzzle every night. Slip past the guards, don't get seen.
 
 `TypeScript` `Three.js` `Reddit Devvit`
