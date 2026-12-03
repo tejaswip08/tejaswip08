@@ -29,7 +29,7 @@ I'm a frontend developer who loves turning complex UI problems into smooth exper
 
 ## 🚀 Hackathon Projects
 
-<a href="https://devpost.com/tejaswip0811"><img src="https://img.shields.io/badge/Devpost-tejaswip0811-003E54?style=flat-square&logo=devpost&logoColor=white" alt="Devpost" /></a> &nbsp; **5 hackathons · 4 achievements · 4 projects** — see everything on my [Devpost portfolio](https://devpost.com/tejaswip0811).
+<a href="https://devpost.com/tejaswip0811"><img src="https://img.shields.io/badge/Devpost-tejaswip0811-003E54?style=flat-square&logo=devpost&logoColor=white" alt="Devpost" /></a> &nbsp; **5 hackathons · 4 achievements** — see everything on my [Devpost portfolio](https://devpost.com/tejaswip0811).
 
 <table>
 <tr>
