@@ -114,12 +114,9 @@ A daily **3D stealth heist** played right in the Reddit feed — a new hand-made
 
 ---
 
-## 📊 GitHub Stats
+## 🔥 GitHub Streak
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=tejaswip08&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejaswip08&layout=compact&theme=tokyonight&hide_border=true" />
 
 <img src="https://streak-stats.demolab.com?user=tejaswip08&theme=tokyonight&hide_border=true" />
 
