@@ -17,17 +17,17 @@
 
 ## 🧠 About Me
 
-I'm a frontend developer who loves turning complex UI problems into smooth experiences — from real-time dashboards and admin systems at work, to **3D browser extensions, voice-driven horror stories and TV games** at hackathons.
+I'm a frontend developer who loves turning complex UI problems into smooth experiences — from real-time dashboards and admin systems at work, to **3D browser extensions, voice-driven horror stories and Reddit games** at hackathons.
 
 - 💼 Building enterprise **Vue 3 + GraphQL** apps at **Mobil80 Solutions**
 - 🐝 Creator of **CodeBridge** — shortlisted in **RevenueCat Shipaton 2026** (later selection round); used daily inside my company
-- 🏆 Lately: hacking with **Kiro**, **MCP**, **Alexa+** and **Fire TV**
+- 🏆 Lately: hacking with **Kiro**, **MCP** and **Alexa+**
 - 🎯 Care about: performance, accessibility, clean code
 - ⚡ Fun fact: half human, half keyboard ⌨️🤖
 
 ---
 
-## 🚀 Hackathon & Side Projects
+## 🚀 Hackathon Projects
 
 <table>
 <tr>
@@ -67,26 +67,6 @@ Interactive horror stories you **talk your way through** on Alexa+. Say one sent
 `TypeScript` `MCP` `Alexa+`
 
 [▶ Live](https://haunt-firetv.vercel.app)
-
-</td>
-<td width="50%" valign="top">
-
-### 📺 [FireLab](https://github.com/tejaswip08/firelab)
-Test your Fire TV game on every Fire TV — even without one. GPU emulation for **60+ models** and a remote-driven game-testing engine.
-
-`TypeScript` `Fire TV` `MIT`
-
-[▶ Live](https://firelab-tv.vercel.app)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔥 [FireTales](https://github.com/tejaswip08/firetales)
-Story experiences built for Fire TV.
-
-`TypeScript`
 
 </td>
 <td width="50%" valign="top">
