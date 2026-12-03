@@ -20,7 +20,7 @@
 I'm a frontend developer who loves turning complex UI problems into smooth experiences — from real-time dashboards and admin systems at work, to **3D browser extensions, voice-driven horror stories and TV games** at hackathons.
 
 - 💼 Building enterprise **Vue 3 + GraphQL** apps at **Mobil80 Solutions**
-- 🐝 Creator of **CodeBridge** — a React Native app my own company uses to share knowledge
+- 🐝 Creator of **CodeBridge** — shortlisted in **RevenueCat Shipaton 2026** (later selection round); used daily inside my company
 - 🏆 Lately: hacking with **Kiro**, **MCP**, **Alexa+** and **Fire TV**
 - 🎯 Care about: performance, accessibility, clean code
 - ⚡ Fun fact: half human, half keyboard ⌨️🤖
@@ -45,6 +45,9 @@ A Chrome/Firefox new-tab extension where every open tab is a vampire in a **3D g
 <td width="50%" valign="top">
 
 ### 🐝 [CodeBridge](https://devpost.com/software/codebridge-6wytns) — *RevenueCat Shipaton 2026*
+
+🏅 **Shortlisted** — advanced to the later selection round of RevenueCat Shipaton 2026
+
 **Ask the teammate who already solved it.**
 An internal Q&A app for dev teams: post a question with screenshots, AI smart-routes it to the right colleague, answers come back as text, photos or **voice notes**, and helpers climb a **3D leaderboard**. Used daily inside our own org.
 I built the whole mobile app — glass UI, custom floating tab bar, flying bee mascot, animated onboarding.
@@ -114,6 +117,20 @@ A daily **3D stealth heist** played right in the Reddit feed — a new hand-made
 <p>
 <img src="https://skillicons.dev/icons?i=vue,react,nextjs,ts,js,html,css,vuetify,materialui,bootstrap,threejs,graphql,aws,python,mysql,git,github,postman,vercel,linux&perline=10" alt="Tech stack" />
 </p>
+
+---
+
+## 🟩 Contributions in 3D
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-green-animate.svg" />
+  <img src="profile-3d-contrib/profile-night-green.svg" alt="3D contribution calendar" />
+</picture>
+
+</div>
 
 ---
 
